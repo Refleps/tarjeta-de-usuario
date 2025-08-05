@@ -1,0 +1,50 @@
+.contenedor {
+    background-color: skyblue;
+    border-radius: 20px 20px 0px 0px;
+    height: 100px;
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    }
+
+img {
+    width: 150px;
+    height: 150px;
+    margin: 25px 0px 0px 70px;
+    border-radius: 80px;
+    border: solid;
+    border-color: white;
+}
+
+.nombre {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 45px;
+}
+
+.info {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    margin-left: 50px;
+}
+
+body {
+    border: solid;
+    width: 700px;
+    height: 530px;
+    border-radius: 20px;
+    margin: 0 auto;
+}
+
+.editar {
+    background-color: black;
+    color: white;
+    display: flex;
+    margin-left: 60px;
+    margin-top: 25px;
+    border: 1px solid;
+    width: 100px;
+    justify-content: center;
+    border-radius: 80px;
+}
